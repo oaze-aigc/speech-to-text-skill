@@ -1,0 +1,8 @@
+name: "speech_to_text"
+title: "语音转文字"
+version: "0.1.0"
+description: "触发词「帮我语音转文字」。语音转文字标准工作流：录音变文字稿：先处理音频，再转写、校对、分段，最后交付能直接用的稿子。"
+trigger: "帮我语音转文字"
+category: "Audio and music"
+language: "zh-CN"
+include_in_prompt: true
